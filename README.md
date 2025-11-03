@@ -1,4 +1,4 @@
-﻿# Carl Chaaya
+﻿# Carl Etienne Chaaya
 
 Associate at Kearney focused on Digital & Analytics engagements, blending operations strategy with data science and AI engineering. I turn ambiguous business problems into measurable impact—whether it is right-sizing medical rosters, forecasting critical supplies, or automating trading workflows.
 
