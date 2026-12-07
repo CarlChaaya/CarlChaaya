@@ -24,7 +24,6 @@ An AI product delivery engine that has taken 4+ client use cases from 0-to-1 pro
 | --- | --- | --- |
 | [theodore-plugin](https://github.com/Theodore-and/theodore-plugin) | Plugin, launcher and installer that bring Theodore into Claude Code and Codex | Python, Rust, shell, PowerShell |
 | [opm-dependency-explorer](https://github.com/CarlChaaya/opm-dependency-explorer) | Models any topic as an ISO 19450 OPM graph and explores it in WebGL, with an agent expansion protocol | TypeScript, Next.js, PixiJS |
-| [ai-illustrator-live](https://github.com/CarlChaaya/ai-illustrator-live) | Live Arabic and English workshop audio turned into summaries and projector-ready illustrations | JavaScript, Whisper, OpenAI |
 | [volunteer-scheduler](https://github.com/CarlChaaya/volunteer-scheduler) | CP-SAT workforce scheduler used by Lebanese Red Cross teams to build rosters | Python, OR-Tools |
 | [duty-scheduler](https://github.com/CarlChaaya/duty-scheduler) | Service that generates balanced medical intern duty rosters with Excel export | Python, Flask |
 | [ppe-inventory-forecasting](https://github.com/CarlChaaya/ppe-inventory-forecasting) | Time-series forecasting of protective equipment use for Lebanese Red Cross EMS | Python, SARIMA, Prophet |
