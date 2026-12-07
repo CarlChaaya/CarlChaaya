@@ -1,36 +1,52 @@
-﻿# Carl Etienne Chaaya
+﻿# Carl-Etienne Chaaya
 
-Associate at Kearney focused on Digital & Analytics engagements, blending operations strategy with data science and AI engineering. I turn ambiguous business problems into measurable impact—whether it is right-sizing medical rosters, forecasting critical supplies, or automating trading workflows.
+I take AI systems from first prototype to production for enterprise and government clients in the Middle East, and I write the code alongside the delivery plan.
 
-## Snapshot
-- **Role:** Associate, Digital & Analytics @ Kearney (based in Dubai, serving clients across the Middle East)
-- **Background:** BE Electrical & Computer Engineering (Artificial Intelligence emphasis), American University of Beirut
-- **Focus areas:** Applied machine learning, optimisation, time-series forecasting, productisation of analytics solutions
-- **Community:** 500+ professional connections, 2K+ followers, active mentor and curriculum contributor in AI communities
+Founder of **[Theodore&](https://theodoreand.ai)** · Manager & AI Factory Lead at **FTI Consulting** · Dubai, UAE
 
-## Experience
-| Period | Role & Organisation | Highlights |
+## Now
+
+**[Theodore&](https://theodoreand.ai)** (founder, since Sep 2025)
+Theodore is an AI consultant that executes and accelerates analyst work. It builds, edits and translates PowerPoint decks with a consultant's design method, and works inside the assistant a team already uses (Claude Code, Codex and others) and inside its own Office and Microsoft 365 files.
+
+- Python agent runtime on the OpenAI Agents SDK, with tool calling that edits Office and Power BI files directly, plus an integration with the OpenAI Codex app server
+- TypeScript frontend, Office and Teams add-ins, and Microsoft Graph integrations across Teams, SharePoint and OneDrive
+- Cross-platform installer, launcher and update client for macOS, Windows and Linux
+- In production for 20+ users at a major UAE consulting firm
+- Public part: [Theodore-and/theodore-plugin](https://github.com/Theodore-and/theodore-plugin). The engine and service are private
+
+**FTI Consulting, AI Factory** (lead, since Jan 2026)
+An AI product delivery engine that has taken 4+ client use cases from 0-to-1 prototypes to production deployment and reuses them across engagements. I own delivery plans and acceptance criteria with client teams, write production Python and TypeScript, and build the eval harnesses and tracing that gate releases. Client work stays private.
+
+## Public projects
+
+| Project | What it is | Stack |
 | --- | --- | --- |
-| 2024 → Present | **Associate**, Kearney | Lead cross-functional teams delivering analytics transformations; manage workstreams from discovery to implementation. |
-| 2023 → 2024 | **Senior Business Analyst**, Kearney | Built LLM-enabled tooling, designed data platforms, and delivered AI roadmaps for regional clients. |
-| 2022 → 2023 | **Business Analyst**, Kearney | Embedded with Advanced Data Analytics practice; delivered ML/AI proofs of concept and operational dashboards. |
-| 2021 | **Teaching & Research Assistant**, American University of Beirut | Supported ML and AI coursework; researched reinforcement learning applications. |
-| 2020 | **Machine Learning Engineer Intern**, Zaka | Authored ML curriculum content and implemented analytical models for education partners. |
+| [theodore-plugin](https://github.com/Theodore-and/theodore-plugin) | Plugin, launcher and installer that bring Theodore into Claude Code and Codex | Python, Rust, shell, PowerShell |
+| [opm-dependency-explorer](https://github.com/CarlChaaya/opm-dependency-explorer) | Models any topic as an ISO 19450 OPM graph and explores it in WebGL, with an agent expansion protocol | TypeScript, Next.js, PixiJS |
+| [ai-illustrator-live](https://github.com/CarlChaaya/ai-illustrator-live) | Live Arabic and English workshop audio turned into summaries and projector-ready illustrations | JavaScript, Whisper, OpenAI |
+| [volunteer-scheduler](https://github.com/CarlChaaya/volunteer-scheduler) | CP-SAT workforce scheduler used by Lebanese Red Cross teams to build rosters | Python, OR-Tools |
+| [duty-scheduler](https://github.com/CarlChaaya/duty-scheduler) | Service that generates balanced medical intern duty rosters with Excel export | Python, Flask |
+| [ppe-inventory-forecasting](https://github.com/CarlChaaya/ppe-inventory-forecasting) | Time-series forecasting of protective equipment use for Lebanese Red Cross EMS | Python, SARIMA, Prophet |
+| [bitcoin-rl-trader](https://github.com/CarlChaaya/bitcoin-rl-trader) | DDPG trading agent with Alpaca paper-trading integration | Python, Stable Baselines3 |
+| [gym-rubiks-cube](https://github.com/CarlChaaya/gym-rubiks-cube) | Custom Gym environment and DQN agents for the 3x3 cube | Python, reinforcement learning |
+| [AgriDoc](https://github.com/CarlChaaya/AgriDoc) | YOLOv5 fine-tuned for crop disease detection | Python, YOLOv5 |
 
-## Certifications & Skills
-- DeepLearning.AI: Deep Learning Specialization, Generative AI with Large Language Models
-- DataCamp: Machine Learning for Finance, Time Series Analysis
-- Technical stack: `Python` · `Flask` · `FastAPI` · `PyTorch` · `Stable Baselines3` · `OR-Tools` · `PuLP` · `Pandas` · `NumPy` · `SQL` · `Azure` · `Docker` · `GitHub Actions`
-- Methods: Operations research, LLM applications, computer vision, time-series forecasting, reinforcement learning
+## Stack
 
-## Selected Projects
-- [Duty Scheduler](https://github.com/CarlChaaya/duty-scheduler) — Production-ready Flask service generating balanced medical intern duty rosters with optimisation and Excel export workflows.
-- [Volunteer Workforce Scheduler](https://github.com/CarlChaaya/volunteer-scheduler) — OR-Tools CP-SAT optimiser and Tkinter UI used by Lebanese Red Cross teams for fast roster creation.
-- [Bitcoin RL Trader](https://github.com/CarlChaaya/bitcoin-rl-trader) — Stable Baselines3 DDPG trading agent with Alpaca paper-trading integration and CLI deployment.
-- [Gym Rubiks Cube Solver](https://github.com/CarlChaaya/gym-rubiks-cube) — Custom OpenAI Gym environment and DQN notebooks achieving 83% 3×3 cube solve accuracy.
-- [PPE Inventory Forecasting](https://github.com/CarlChaaya/ppe-inventory-forecasting) — ARIMA-based forecasting workflow predicting protective equipment consumption for emergency services.
-- [AgriDoc](https://github.com/CarlChaaya/AgriDoc) — YOLOv5 fine-tuning for crop disease detection across agricultural imagery datasets.
+- **AI engineering:** OpenAI Agents SDK, Codex app server, agents and tool calling, RAG, fine-tuning, evals, tracing
+- **Languages and frameworks:** Python, TypeScript, JavaScript, React, Next.js, SQL
+- **Platforms:** PostgreSQL, Microsoft Graph, Office add-ins, Docker, CI/CD, Power BI
+- **Delivery:** prototype to production, delivery plans and critical path, value cases and KPIs, adoption
 
-## Let’s Connect
-- LinkedIn: https://www.linkedin.com/in/carl-etienne-chaaya/
-- Email: carletiennechaaya@gmail.com
+## Background
+
+- **Kearney**, Manager, Digital & Analytics (2021 to 2026): engagements for energy, telecommunications, banking, fintech and government clients, including generative AI systems used in production by a telecom executive team
+- **Zaka.ai**, Machine Learning Engineer (2020)
+- **American University of Beirut**, BE Electrical & Computer Engineering, AI track, CGPA 4.0/4.0
+- **Lebanese Red Cross**, Mission Leader since 2018
+- Arabic, English and French
+
+## Contact
+
+[theodoreand.ai](https://theodoreand.ai) · [LinkedIn](https://www.linkedin.com/in/carl-etienne-chaaya/) · chaayacarletienne@gmail.com
